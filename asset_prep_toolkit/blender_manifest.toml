@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "asset_prep_toolkit"
+version = "1.0.0"
+name = "Asset Prep Toolkit"
+tagline = "Check, clean, export and render 3D assets"
+maintainer = "Oyediran Marius Oyebanji"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Import-Export", "Mesh", "Render"]
+
+[permissions]
+files = "Writes exported .glb files and rendered images to folders you choose"
